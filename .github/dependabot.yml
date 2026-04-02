@@ -1,0 +1,17 @@
+version: 2
+updates:
+  - package-ecosystem: "nuget"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Europe/Amsterdam"
+    groups:
+      aws-sdk:
+        patterns:
+          - "AWSSDK.*"
+      dotnet-minor:
+        update-types:
+          - "minor"
+          - "patch"
